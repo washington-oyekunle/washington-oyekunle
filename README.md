@@ -1,4 +1,4 @@
-<h1>Husseini Washington</h1>
+<h1>Oyekunle Washington</h1>
 
 Full-stack engineer · Accra, Ghana · open to remote
 
