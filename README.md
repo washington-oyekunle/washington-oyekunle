@@ -1,9 +1,13 @@
-<h1>Oyekunle Washington</h1>
+# Oyekunle Washington
 
-Full-stack engineer · Accra, Ghana · open to remote
+A developer building across AI, robotics, blockchain, and intelligent systems. Loving every moment of it.
 
-Interfaces in React and TypeScript. APIs in Node and Python. Retrieval systems that cite their sources, and ledgers that refuse to go out of balance.
+**My two cents:** Have an idea? Build it. Thinking about it is never quite as good as bringing it to life.
+
+---
+
+Accra, Ghana · open to remote
 
 ```
-React · TypeScript · Node · Python · FastAPI · Postgres · Solana · DeFi primitives
+AI · Robotics · Blockchain · Python · TypeScript · Node · FastAPI · Solana
 ```
